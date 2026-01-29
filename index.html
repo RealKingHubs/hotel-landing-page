@@ -1,135 +1,55 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <title>Odo Kingsley Uchenna — Portfolio</title>
-  <link rel="stylesheet" href="css/styles.css"/>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel &amp; Stays</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="container">
-    <header class="header">
-      <div class="brand">
-        <div class="logo">OK</div>
-        <div>
-          <div style="font-weight:800">Odo Kingsley Uchenna</div>
-          <div style="color:var(--muted);font-size:13px">Software developer | Cloud Engineer</div>
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Find great places to stay</h1>
+            <p>Search deals for hotels, homes, and more</p>
+            <form id="search-form">
+                <input type="text" placeholder="Where are you going?" required>
+                <input type="date" required>
+                <button type="submit">Search</button>
+            </form>
         </div>
-      </div>
-      <nav class="nav">
-        <a href="index.html">Home</a>
-        <a href="contact.html">Contact</a>
-        <a href="#projects">Projects</a>
-        <a href="#blog">Blog</a>
-        <a href="#services">Services</a>
-        <a href="#testimonials">Testimonials</a>
-      </nav>
-      <button class="hamburger btn ghost" aria-label="menu" onclick="toggleMobileNav()">☰</button>
     </header>
 
-    <main>
-      <section class="profile">
-        <div class="avatar">
-          <img src="assets/profile.svg" alt="Profile picture">
+    <!-- Featured Stays -->
+    <section class="listings">
+        <h2>Featured Places</h2>
+        <div class="cards">
+            <!-- Card 1 -->
+            <div class="card">
+                <div class="card-img" data-img="city-hotel-1"></div>
+                <h3>City View Hotel</h3>
+                <p>From $120/night</p>
+            </div>
+            <!-- Card 2 -->
+            <div class="card">
+                <div class="card-img" data-img="beach-resort"></div>
+                <h3>Beachside Resort</h3>
+                <p>From $230/night</p>
+            </div>
+            <!-- Card 3 -->
+            <div class="card">
+                <div class="card-img" data-img="mountain-lodge"></div>
+                <h3>Mountain Lodge</h3>
+                <p>From $180/night</p>
+            </div>
         </div>
-        <div>
-          <div class="name">Odo Kingsley Uchenna</div>
-          <div class="role">Software developer | Cloud Engineer — Enugu, Nigeria</div>
-          <p class="bio">Meet Odo Kingsley Uchenna, a passionate technologist based in Enugu, Nigeria. My journey began by building WordPress websites, which ignited my curiosity about the vast digital ecosystem. This curiosity led me to pursue a career as a Cloud Engineer. I believe every challenge has a solution, and my goal is to efficiently engineer reliable, scalable answers.</p>
+    </section>
 
-          <div class="skills" aria-hidden="false">
-            <div class="skill">HTML</div>
-            <div class="skill">CSS</div>
-            <div class="skill">JavaScript</div>
-            <div class="skill">Bash Script</div>
-          </div>
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Travel & Stays. All rights reserved.</p>
+    </footer>
 
-          <div style="margin-top:14px;display:flex;gap:10px">
-            <a class="btn pulse" href="#projects">View projects</a>
-            <a class="btn ghost" href="contact.html">Contact</a>
-            <button class="btn" id="downloadCV">Download CV</button>
-          </div>
-        </div>
-      </section>
-
-      <div class="grid">
-        <div>
-          <section id="projects">
-            <div class="section-title"><h2>Projects</h2></div>
-            <div class="projects">
-              <article class="project" onclick="window.open('https://realkinghubs.github.io/Student-Result-App/','_blank')">
-                <div style="display:flex;justify-content:space-between;align-items:center">
-                  <div><strong>Result App</strong><div style="color:var(--muted);margin-top:6px">I built an app to make recording and calculating student results faster and easier — saving about 30% of teachers' time.</div></div>
-                  <div style="font-size:12px;padding:6px 8px;border-radius:8px;background:linear-gradient(90deg,var(--accent-a),var(--accent-b));font-weight:700">Live</div>
-                </div>
-                <div class="tools"><span class="tool">HTML</span><span class="tool">CSS</span><span class="tool">JavaScript</span></div>
-              </article>
-
-              <article class="project">
-                <strong>Placeholder Project</strong>
-                <div style="color:var(--muted);margin-top:6px">Replace this with other projects. Solid card design with hover effect and tools list.</div>
-                <div class="tools"><span class="tool">React</span><span class="tool">Node.js</span></div>
-              </article>
-
-              <article class="project">
-                <strong>Portfolio Revamp</strong>
-                <div style="color:var(--muted);margin-top:6px">A colorful, responsive portfolio design that highlights brand and personality.</div>
-                <div class="tools"><span class="tool">HTML</span><span class="tool">CSS</span></div>
-              </article>
-
-              <article class="project">
-                <strong>More Coming Soon</strong>
-                <div style="color:var(--muted);margin-top:6px">I can add case studies, screenshots, deployment links and source code for every project.</div>
-                <div class="tools"><span class="tool">GitHub</span></div>
-              </article>
-            </div>
-          </section>
-
-          <section id="services">
-            <div class="section-title"><h2>Services</h2></div>
-            <div class="cards">
-              <div class="panel card"><h3>Web Development</h3><p style="color:var(--muted)">From static sites to dynamic single page apps — I build clean, performant frontends.</p></div>
-              <div class="panel card"><h3>Cloud Engineering</h3><p style="color:var(--muted)">Designing scalable, reliable cloud infrastructure and automation (IaC, CI/CD).</p></div>
-              <div class="panel card"><h3>Consulting</h3><p style="color:var(--muted)">Tech strategy, architecture reviews, and mentoring.</p></div>
-            </div>
-          </section>
-
-          <section id="blog">
-            <div class="section-title"><h2>Blog</h2></div>
-            <div class="cards">
-              <div class="panel card"><h4><a href="https://medium.com/" target="_blank" style="color:var(--text);text-decoration:none">How I started with WordPress</a></h4><p style="color:var(--muted)">Short excerpt — link to full blog post on your Medium profile.</p></div>
-              <div class="panel card"><h4><a href="https://medium.com/" target="_blank" style="color:var(--text);text-decoration:none">Cloud basics for small teams</a></h4><p style="color:var(--muted)">Short excerpt — deployable guides, scripts and tips.</p></div>
-              <div class="panel card"><h4><a href="https://medium.com/" target="_blank" style="color:var(--text);text-decoration:none">Automating student results</a></h4><p style="color:var(--muted)">Case study on the Result App and lessons learned.</p></div>
-            </div>
-          </section>
-
-          <section id="testimonials">
-            <div class="section-title"><h2>Testimonials</h2></div>
-            <div class="cards">
-              <div class="panel card"><strong>Teacher A</strong><p style="color:var(--muted)">"Saved so much time with the results app — brilliant work."</p></div>
-              <div class="panel card"><strong>Colleague</strong><p style="color:var(--muted)">"Solid engineering and thoughtful design."</p></div>
-              <div class="panel card"><strong>Client</strong><p style="color:var(--muted)">"Delivered on time and exceeded expectations."</p></div>
-            </div>
-          </section>
-        </div>
-
-        <aside>
-          <div class="panel">
-            <h3>Contact</h3>
-            <p style="color:var(--muted)">Email: <a href="mailto:odokingsleyu@gmail.com" style="color:var(--muted)">odokingsleyu@gmail.com</a></p>
-            <p style="color:var(--muted)">Phone: <a href="tel:+2349135025695" style="color:var(--muted)">+234 913 502 5695</a></p>
-            <div style="display:flex;gap:8px;margin-top:10px">
-              <a class="btn ghost" href="contact.html">Send message</a>
-              <button class="btn" id="downloadID">Download ID</button>
-            </div>
-          </div>
-        </aside>
-      </div>
-    </main>
-
-    <footer>Copyright © 2025 Odo Kingsley Uchenna — Built with ❤️</footer>
-  </div>
-
-  <script src="js/main.js"></script>
+    <script src="scripts.js"></script>
 </body>
 </html>
