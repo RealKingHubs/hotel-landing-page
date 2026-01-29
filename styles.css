@@ -1,0 +1,107 @@
+/* Basic reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Hero */
+.hero {
+    background: linear-gradient(rgba(0, 58, 138, 0.8), rgba(0, 58, 138, 0.8)),
+                url("hero-placeholder.jpg") center/cover no-repeat;
+    color: #fff;
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 2rem;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+}
+
+#search-form input,
+#search-form button {
+    padding: 0.8rem 1rem;
+    border-radius: 4px;
+    border: none;
+    margin: 0.3rem;
+}
+
+#search-form input {
+    width: 180px;
+}
+
+#search-form button {
+    background: #ff5a5f;
+    color: #fff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#search-form button:hover {
+    background: #e04d51;
+}
+
+/* Listings */
+.listings {
+    padding: 2rem;
+    text-align: center;
+}
+
+.listings h2 {
+    margin-bottom: 1rem;
+    font-size: 2rem;
+    color: #003a8a;
+}
+
+.cards {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 280px;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card-img {
+    height: 180px;
+    background: #eee center/cover no-repeat;
+}
+
+.card h3 {
+    margin: 1rem;
+    color: #003a8a;
+}
+
+.card p {
+    margin: 0 1rem 1rem;
+    color: #555;
+}
+
+/* Footer */
+.footer {
+    background: #f7f7f7;
+    text-align: center;
+    padding: 1rem;
+    color: #444;
+}
